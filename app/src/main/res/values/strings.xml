@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">HABBİTS</string>
+    <string name="nav_panel">Panel</string>
+    <string name="nav_analytics">Analiz</string>
+    <string name="nav_archive">Arşiv</string>
+    <string name="nav_settings">Ayarlar</string>
+    <string name="offline_local_status">Çevrimdışı • Lokal</string>
+    <string name="replay_animations">Animasyonu Tekrar Oynat</string>
+    <string name="collapse_sidebar">Menüyü daralt</string>
+    <string name="expand_sidebar">Menüyü genişlet</string>
+    <string name="today_label">Bugün</string>
+    <string name="yesterday_label">Dün</string>
+    <string name="today_status_title">BUGÜNKÜ DURUM</string>
+    <string name="yesterday_status_title">DÜNKÜ DURUM</string>
+    <string name="last_7_days_title">SON 7 GÜN</string>
+    <string name="daily_flow_title">GÜNLÜK AKIŞ</string>
+    <string name="weekly_section_title">HAFTALIK</string>
+    <string name="yearly_stats_title">İSTATİSTİKLER (YILLIK)</string>
+    <string name="weekly_plan_title">BU HAFTANIN PLANI</string>
+    <string name="journal_title">GÜNLÜK</string>
+    <string name="recent_english_words_title">SON İNGİLİZCE KELİMELER</string>
+    <string name="latin_terms_title">LATİNCE TERİMLER</string>
+</resources>
